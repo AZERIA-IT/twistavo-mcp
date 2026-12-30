@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.twistavo/creative",
+  "description": "Read-only price quotes for AI images, videos and Scene Recast, with links to the Twistavo studio.",
+  "title": "Twistavo",
+  "version": "1.0.0",
+  "websiteUrl": "https://twistavo.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://twistavo.com/api/mcp"
+    }
+  ]
+}
